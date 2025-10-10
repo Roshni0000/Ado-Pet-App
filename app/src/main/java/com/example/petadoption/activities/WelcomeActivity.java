@@ -1,13 +1,14 @@
 package com.example.petadoption.activities;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.view.animation.Animation;
 import android.view.animation.AnimationUtils;
 import android.widget.Button;
+import android.widget.ImageButton;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.cardview.widget.CardView;
-import android.content.Intent;
 
 import com.example.petadoption.R;
 
@@ -15,6 +16,7 @@ public class WelcomeActivity extends AppCompatActivity {
 
     private View bottomSheetContainer;
     private Button adoptButton;
+    private ImageButton mapButton;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -23,6 +25,7 @@ public class WelcomeActivity extends AppCompatActivity {
 
         bottomSheetContainer = findViewById(R.id.bottom_sheet_container);
         adoptButton = findViewById(R.id.adopt_button);
+        mapButton = findViewById(R.id.map_button);
 
         adoptButton.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -35,6 +38,16 @@ public class WelcomeActivity extends AppCompatActivity {
             }
         });
 
+        mapButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(WelcomeActivity.this, MapActivity.class);
+                intent.putExtra("city", "Mumbai"); // Example: Pass a default city
+                startActivity(intent);
+                overridePendingTransition(R.anim.slide_up, R.anim.slide_out_up);
+            }
+        });
+
         CardView dogCard = findViewById(R.id.dog_category_card);
         dogCard.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -42,6 +55,7 @@ public class WelcomeActivity extends AppCompatActivity {
                 Intent intent = new Intent(WelcomeActivity.this, PetListActivity.class);
                 intent.putExtra("category", "Dog");
                 startActivity(intent);
+                overridePendingTransition(R.anim.slide_up, R.anim.slide_out_up);
             }
         });
 
@@ -52,6 +66,7 @@ public class WelcomeActivity extends AppCompatActivity {
                 Intent intent = new Intent(WelcomeActivity.this, PetListActivity.class);
                 intent.putExtra("category", "Cat");
                 startActivity(intent);
+                overridePendingTransition(R.anim.slide_up, R.anim.slide_out_up);
             }
         });
     }

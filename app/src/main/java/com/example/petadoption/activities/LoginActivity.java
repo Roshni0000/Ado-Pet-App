@@ -23,6 +23,8 @@ public class LoginActivity extends AppCompatActivity {
                 Intent intent = new Intent(LoginActivity.this, WelcomeActivity.class);
                 startActivity(intent);
                 overridePendingTransition(R.anim.slide_up, R.anim.slide_out_up);
+                // Show a Toast message for successful login
+                android.widget.Toast.makeText(LoginActivity.this, "Login Successful!", android.widget.Toast.LENGTH_SHORT).show();
             }
         });
     }

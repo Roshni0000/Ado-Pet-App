@@ -6,6 +6,8 @@
     <color name="button_background">#FE854F</color>
     <color name="dark_text">#FF2C2C2C</color>
     <color name="light_blue_gray_background">#E8F0F2</color>
+    <color name="light_orange">#FFE0B2</color>
+    <color name="primary_orange">#E65100</color>
     <color name="text_white">#FFFFFF</color>
     <color name="textfield_background">#EDBEA4</color>
     <color name="textfield_cursor_text">#BF592B</color>
