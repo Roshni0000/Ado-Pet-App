@@ -53,6 +53,9 @@ public final class ActivitySignupBinding implements ViewBinding {
   public final TextView passwordLabel;
 
   @NonNull
+  public final TextView signInText;
+
+  @NonNull
   public final TextView signupTitle;
 
   @NonNull
@@ -62,7 +65,7 @@ public final class ActivitySignupBinding implements ViewBinding {
       @NonNull View bottomView, @NonNull EditText emailEdittext, @NonNull TextView emailLabel,
       @NonNull ImageView loginCatImage, @NonNull EditText nameEdittext, @NonNull TextView nameLabel,
       @NonNull Button nextButton, @NonNull EditText passwordEdittext,
-      @NonNull TextView passwordLabel, @NonNull TextView signupTitle,
+      @NonNull TextView passwordLabel, @NonNull TextView signInText, @NonNull TextView signupTitle,
       @NonNull TextView welcomeText) {
     this.rootView = rootView;
     this.adopetText = adopetText;
@@ -75,6 +78,7 @@ public final class ActivitySignupBinding implements ViewBinding {
     this.nextButton = nextButton;
     this.passwordEdittext = passwordEdittext;
     this.passwordLabel = passwordLabel;
+    this.signInText = signInText;
     this.signupTitle = signupTitle;
     this.welcomeText = welcomeText;
   }
@@ -166,6 +170,12 @@ public final class ActivitySignupBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.sign_in_text;
+      TextView signInText = ViewBindings.findChildViewById(rootView, id);
+      if (signInText == null) {
+        break missingId;
+      }
+
       id = R.id.signup_title;
       TextView signupTitle = ViewBindings.findChildViewById(rootView, id);
       if (signupTitle == null) {
@@ -180,7 +190,7 @@ public final class ActivitySignupBinding implements ViewBinding {
 
       return new ActivitySignupBinding((ScrollView) rootView, adopetText, bottomView, emailEdittext,
           emailLabel, loginCatImage, nameEdittext, nameLabel, nextButton, passwordEdittext,
-          passwordLabel, signupTitle, welcomeText);
+          passwordLabel, signInText, signupTitle, welcomeText);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

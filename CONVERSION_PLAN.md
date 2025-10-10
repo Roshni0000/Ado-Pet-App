@@ -4,3 +4,4 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | `app/src/main/java/com/example/petadoption/screens/details/DetailsScreen.kt` | `DetailsScreen` | `Activity` | `DetailsActivity.kt` | `activity_details.xml` | `Explicit Intent` | Mapped to Activity as it represents a full screen. |
 | `app/src/main/java/com/example/petadoption/screens/SignUpScreen.kt` | `SignUpScreen` | `Activity` | `SignupActivity.java` | `activity_signup.xml` | `Explicit Intent` | Converted to a Java Activity with a visually identical XML layout. |
+| `app/src/main/java/com/example/petadoption/screens/login/LoginScreen.kt` | `LoginScreen` | `Activity` | `LoginActivity.java` | `activity_login.xml` | `Explicit Intent` | Converted to a Java Activity. Navigation from SignupActivity is set up. |

@@ -14,8 +14,8 @@
 
         <View
             android:id="@+id/bottom_view"
-            android:layout_width="0dp"
-            android:layout_height="0dp"
+            android:layout_width="412dp"
+            android:layout_height="586dp"
             android:background="@drawable/bottom_shape_background"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
@@ -96,6 +96,7 @@
             android:layout_height="wrap_content"
             android:background="@drawable/rounded_edittext_background"
             android:fontFamily="@font/poppins_regular"
+            android:inputType="textCapWords"
             android:padding="12dp"
             android:textColor="@color/textfield_cursor_text"
             android:textColorHint="@color/textfield_cursor_text"
@@ -105,7 +106,9 @@
             android:layout_marginStart="32dp"
             android:layout_marginEnd="32dp"
             android:layout_marginTop="8dp"
-            android:translationY="20dp"/>
+            android:translationY="20dp"
+            android:imeOptions="actionNext"
+            android:nextFocusForward="@id/email_edittext"/>
 
         <TextView
             android:id="@+id/email_label"
@@ -138,7 +141,9 @@
             android:layout_marginStart="32dp"
             android:layout_marginEnd="32dp"
             android:layout_marginTop="8dp"
-            android:translationY="20dp"/>
+            android:translationY="20dp"
+            android:imeOptions="actionNext"
+            android:nextFocusForward="@id/password_edittext"/>
 
         <TextView
             android:id="@+id/password_label"
@@ -171,7 +176,9 @@
             android:layout_marginStart="32dp"
             android:layout_marginEnd="32dp"
             android:layout_marginTop="8dp"
-            android:translationY="20dp"/>
+            android:translationY="20dp"
+            android:imeOptions="actionGo"
+            android:nextFocusForward="@id/next_button"/>
 
         <Button
             android:id="@+id/next_button"
@@ -210,6 +217,7 @@
                 android:textSize="14sp" />
 
             <TextView
+                android:id="@+id/sign_in_text"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/poppins_bold"

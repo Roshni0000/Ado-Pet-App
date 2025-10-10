@@ -40,6 +40,15 @@ int anim m3_side_sheet_slide_out 0x7f010026
 int anim mtrl_bottom_sheet_slide_in 0x7f010027
 int anim mtrl_bottom_sheet_slide_out 0x7f010028
 int anim mtrl_card_lowers_interpolator 0x7f010029
+int anim slide_down 0x7f01002e
+int anim slide_in_down 0x7f010031
+int anim slide_in_left 0x7f01002a
+int anim slide_in_right 0x7f01002b
+int anim slide_out_left 0x7f01002c
+int anim slide_out_right 0x7f01002d
+int anim slide_out_up 0x7f010032
+int anim slide_up 0x7f01002f
+int anim stay_still 0x7f010030
 int animator design_appbar_state_list_animator 0x7f020000
 int animator design_fab_hide_motion_spec 0x7f020001
 int animator design_fab_show_motion_spec 0x7f020002
@@ -3265,7 +3274,9 @@ int id line3 0x7f0900ee
 int id linear 0x7f0900ef
 int id listMode 0x7f0900f0
 int id list_item 0x7f0900f1
+int id login_button 0x7f0901f9
 int id login_cat_image 0x7f0900f2
+int id login_title 0x7f0901fa
 int id m3_side_sheet 0x7f0900f3
 int id marquee 0x7f0900f4
 int id masked 0x7f0900f5
@@ -3425,6 +3436,8 @@ int id shortcut 0x7f09018e
 int id showCustom 0x7f09018f
 int id showHome 0x7f090190
 int id showTitle 0x7f090191
+int id sign_in_text 0x7f0901fb
+int id signin_subtitle 0x7f0901fc
 int id signup_title 0x7f090192
 int id sin 0x7f090193
 int id skipCollapsed 0x7f090194
@@ -3642,6 +3655,7 @@ int layout abc_search_view 0x7f0c0019
 int layout abc_select_dialog_material 0x7f0c001a
 int layout abc_tooltip 0x7f0c001b
 int layout activity_details 0x7f0c001c
+int layout activity_login 0x7f0c006b
 int layout activity_signup 0x7f0c001d
 int layout custom_dialog 0x7f0c001e
 int layout design_bottom_navigation_item 0x7f0c001f
@@ -3769,9 +3783,11 @@ int string error_icon_content_description 0x7f0f002c
 int string exposed_dropdown_menu_content_description 0x7f0f002d
 int string fab_transformation_scrim_behavior 0x7f0f002e
 int string fab_transformation_sheet_behavior 0x7f0f002f
+int string forgot_password 0x7f0f00a8
 int string hide_bottom_view_on_scroll_behavior 0x7f0f0030
 int string icon_content_description 0x7f0f0031
 int string item_view_role_description 0x7f0f0032
+int string login 0x7f0f00a9
 int string m3_ref_typeface_brand_medium 0x7f0f0033
 int string m3_ref_typeface_brand_regular 0x7f0f0034
 int string m3_ref_typeface_plain_medium 0x7f0f0035
@@ -3886,6 +3902,7 @@ int string searchview_navigation_content_description 0x7f0f00a1
 int string side_sheet_accessibility_pane_title 0x7f0f00a2
 int string side_sheet_behavior 0x7f0f00a3
 int string sign_in 0x7f0f00a4
+int string sign_in_to_continue 0x7f0f00aa
 int string sign_up 0x7f0f00a5
 int string status_bar_notification_info_overflow 0x7f0f00a6
 int string welcome_to 0x7f0f00a7

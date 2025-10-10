@@ -41,6 +41,15 @@ anim m3_side_sheet_slide_out
 anim mtrl_bottom_sheet_slide_in
 anim mtrl_bottom_sheet_slide_out
 anim mtrl_card_lowers_interpolator
+anim slide_down
+anim slide_in_down
+anim slide_in_left
+anim slide_in_right
+anim slide_out_left
+anim slide_out_right
+anim slide_out_up
+anim slide_up
+anim stay_still
 animator design_appbar_state_list_animator
 animator design_fab_hide_motion_spec
 animator design_fab_show_motion_spec
@@ -3266,7 +3275,9 @@ id line3
 id linear
 id listMode
 id list_item
+id login_button
 id login_cat_image
+id login_title
 id m3_side_sheet
 id marquee
 id masked
@@ -3426,6 +3437,8 @@ id shortcut
 id showCustom
 id showHome
 id showTitle
+id sign_in_text
+id signin_subtitle
 id signup_title
 id sin
 id skipCollapsed
@@ -3643,6 +3656,7 @@ layout abc_search_view
 layout abc_select_dialog_material
 layout abc_tooltip
 layout activity_details
+layout activity_login
 layout activity_signup
 layout custom_dialog
 layout design_bottom_navigation_item
@@ -3770,9 +3784,11 @@ string error_icon_content_description
 string exposed_dropdown_menu_content_description
 string fab_transformation_scrim_behavior
 string fab_transformation_sheet_behavior
+string forgot_password
 string hide_bottom_view_on_scroll_behavior
 string icon_content_description
 string item_view_role_description
+string login
 string m3_ref_typeface_brand_medium
 string m3_ref_typeface_brand_regular
 string m3_ref_typeface_plain_medium
@@ -3887,6 +3903,7 @@ string searchview_navigation_content_description
 string side_sheet_accessibility_pane_title
 string side_sheet_behavior
 string sign_in
+string sign_in_to_continue
 string sign_up
 string status_bar_notification_info_overflow
 string welcome_to

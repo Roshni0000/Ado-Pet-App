@@ -1,5 +1,14 @@
 R_DEF: Internal format may change without notice
 local
+anim slide_down
+anim slide_in_down
+anim slide_in_left
+anim slide_in_right
+anim slide_out_left
+anim slide_out_right
+anim slide_out_up
+anim slide_up
+anim stay_still
 color ado_pet_text_color
 color background_color
 color bottom_shape_color
@@ -30,24 +39,32 @@ id adopet_text
 id bottom_view
 id email_edittext
 id email_label
+id login_button
 id login_cat_image
+id login_title
 id name_edittext
 id name_label
 id next_button
 id password_edittext
 id password_label
+id sign_in_text
+id signin_subtitle
 id signup_title
 id welcome_text
 layout activity_details
+layout activity_login
 layout activity_signup
 string ado_pet
 string already_have_account
 string app_name
 string email
+string forgot_password
+string login
 string name
 string next
 string password
 string sign_in
+string sign_in_to_continue
 string sign_up
 string welcome_to
 style Theme.PetAdoption
