@@ -63,7 +63,10 @@ id adopet_text
 id adopt_button
 id bottom_sheet_container
 id bottom_view
+id cat_category_card
 id category_label
+id category_title
+id dog_category_card
 id email_edittext
 id email_label
 id image_cat_right
@@ -79,6 +82,10 @@ id next_button
 id orange_box_container
 id password_edittext
 id password_label
+id pet_details
+id pet_image
+id pet_name
+id pets_recycler_view
 id rehome_text
 id sign_in_text
 id signin_subtitle
@@ -88,8 +95,10 @@ id top_bar_title
 id welcome_text
 layout activity_details
 layout activity_login
+layout activity_pet_list
 layout activity_signup
 layout activity_welcome
+layout list_item_pet
 string ado_pet
 string adopt_a_pet
 string already_have_account

@@ -1,5 +1,5 @@
 com.example.petadoption.app-transition-1.2.0-0 C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\198f6d5718ae51e75f27bfff10068098\transformed\transition-1.2.0\res
-com.example.petadoption.app-recyclerview-1.1.0-1 C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\1b51677a1652cb9221e4b9a8adab958a\transformed\recyclerview-1.1.0\res
+com.example.petadoption.app-recyclerview-1.2.1-1 C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\25559ff073ca205bf9585c2f291964ee\transformed\recyclerview-1.2.1\res
 com.example.petadoption.app-constraintlayout-2.1.4-2 C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\277acb44cda5a039f8c9dd6e3f6ef4b6\transformed\constraintlayout-2.1.4\res
 com.example.petadoption.app-jetified-activity-1.6.0-3 C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\28523d7a32b89e7d0e88f3d65d6f5ce8\transformed\jetified-activity-1.6.0\res
 com.example.petadoption.app-jetified-lifecycle-process-2.4.1-4 C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\2e6c2777d222b10edc4a57fc219227af\transformed\jetified-lifecycle-process-2.4.1\res
