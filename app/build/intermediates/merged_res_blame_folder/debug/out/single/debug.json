@@ -36,6 +36,10 @@
         "source": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-main-30:\\drawable\\dog.png"
     },
     {
+        "merged": "com.example.petadoption.app-merged_res-28:/layout_activity_details.xml.flat",
+        "source": "com.example.petadoption.app-main-30:/layout/activity_details.xml"
+    },
+    {
         "merged": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-merged_res-28:\\anim_slide_down.xml.flat",
         "source": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-main-30:\\anim\\slide_down.xml"
     },
@@ -72,10 +76,6 @@
         "source": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-main-30:\\font\\more_sugar_regular.ttf"
     },
     {
-        "merged": "com.example.petadoption.app-merged_res-28:/layout_activity_pet_list.xml.flat",
-        "source": "com.example.petadoption.app-main-30:/layout/activity_pet_list.xml"
-    },
-    {
         "merged": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-merged_res-28:\\drawable_ic_launcher_placeholder_round.xml.flat",
         "source": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-main-30:\\drawable\\ic_launcher_placeholder_round.xml"
     },
@@ -88,12 +88,12 @@
         "source": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-main-30:\\anim\\slide_out_right.xml"
     },
     {
-        "merged": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-merged_res-28:\\drawable_ic_launcher_placeholder.xml.flat",
-        "source": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-main-30:\\drawable\\ic_launcher_placeholder.xml"
-    },
-    {
         "merged": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-merged_res-28:\\layout_activity_pet_list.xml.flat",
         "source": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-main-30:\\layout\\activity_pet_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-merged_res-28:\\drawable_ic_launcher_placeholder.xml.flat",
+        "source": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-main-30:\\drawable\\ic_launcher_placeholder.xml"
     },
     {
         "merged": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-merged_res-28:\\drawable_app_logo.png.flat",

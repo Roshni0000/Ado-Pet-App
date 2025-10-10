@@ -14,12 +14,18 @@ import java.util.List;
 
 public class PetListAdapter extends RecyclerView.Adapter<PetListAdapter.PetViewHolder> {
 
+    public interface OnPetClickListener {
+        void onPetClick(Pet pet);
+    }
+
     private final List<Pet> petList;
     private final Context context;
+    private final OnPetClickListener listener;
 
-    public PetListAdapter(Context context, List<Pet> petList) {
+    public PetListAdapter(Context context, List<Pet> petList, OnPetClickListener listener) {
         this.context = context;
         this.petList = petList;
+        this.listener = listener;
     }
 
     @NonNull
@@ -32,16 +38,7 @@ public class PetListAdapter extends RecyclerView.Adapter<PetListAdapter.PetViewH
     @Override
     public void onBindViewHolder(@NonNull PetViewHolder holder, int position) {
         Pet pet = petList.get(position);
-        holder.petName.setText(pet.name);
-        holder.petDetails.setText(String.format("%s | %s", pet.species, pet.breed));
-        holder.petImage.setImageResource(pet.imageUrl);
-
-        // TODO: Implement click listener to navigate to details screen
-        // holder.itemView.setOnClickListener(v -> {
-        //     Intent intent = new Intent(context, DetailsActivity.class);
-        //     intent.putExtra("petId", pet.id);
-        //     context.startActivity(intent);
-        // });
+        holder.bind(pet, listener);
     }
 
     @Override
@@ -59,6 +56,13 @@ public class PetListAdapter extends RecyclerView.Adapter<PetListAdapter.PetViewH
             petImage = itemView.findViewById(R.id.pet_image);
             petName = itemView.findViewById(R.id.pet_name);
             petDetails = itemView.findViewById(R.id.pet_details);
+        }
+
+        public void bind(final Pet pet, final OnPetClickListener listener) {
+            petName.setText(pet.name);
+            petDetails.setText(String.format("%s | %s", pet.species, pet.breed));
+            petImage.setImageResource(pet.imageUrl);
+            itemView.setOnClickListener(v -> listener.onPetClick(pet));
         }
     }
 }

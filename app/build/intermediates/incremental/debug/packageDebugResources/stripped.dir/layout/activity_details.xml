@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_blue_gray_background"
+    tools:context=".activities.DetailsActivity">
+
+    <!-- Top Bar -->
+    <ImageView
+        android:id="@+id/top_bar_logo"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/app_logo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/top_bar_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="@string/ado_pet"
+        android:textColor="@color/bottom_shape_color"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/top_bar_logo"
+        app:layout_constraintStart_toEndOf="@id/top_bar_logo"
+        app:layout_constraintTop_toTopOf="@id/top_bar_logo" />
+
+    <LinearLayout
+        android:id="@+id/details_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        app:layout_constraintTop_toBottomOf="@id/top_bar_logo"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            app:cardCornerRadius="16dp"
+            app:cardBackgroundColor="@color/bottom_shape_color">
+
+            <ImageView
+                android:id="@+id/pet_image_detail"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitCenter"
+                android:padding="16dp"
+                tools:src="@drawable/dog"/>
+
+        </androidx.cardview.widget.CardView>
+
+        <Space android:layout_height="16dp" android:layout_width="wrap_content"/>
+
+        <TextView
+            android:id="@+id/pet_name_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            tools:text="Buddy"/>
+
+        <Space android:layout_height="8dp" android:layout_width="wrap_content"/>
+
+        <TextView
+            android:id="@+id/pet_breed_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="22sp"
+            android:textColor="@android:color/black"
+            tools:text="Dog | Golden Retriever"/>
+
+        <Space android:layout_height="8dp" android:layout_width="wrap_content"/>
+
+        <TextView
+            android:id="@+id/pet_age_gender_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@android:color/black"
+            tools:text="Age: 2 | Gender: Male"/>
+
+        <Space android:layout_height="16dp" android:layout_width="wrap_content"/>
+
+        <TextView
+            android:id="@+id/pet_description_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="@android:color/black"
+            android:textAlignment="center"
+            tools:text="Friendly and playful"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/pet_not_found_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pet not found"
+        android:textColor="@android:color/holo_red_dark"
+        android:textSize="22sp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

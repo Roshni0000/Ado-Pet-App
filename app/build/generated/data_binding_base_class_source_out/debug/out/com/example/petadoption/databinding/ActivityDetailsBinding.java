@@ -4,20 +4,66 @@ package com.example.petadoption.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.viewbinding.ViewBinding;
+import androidx.viewbinding.ViewBindings;
 import com.example.petadoption.R;
 import java.lang.NullPointerException;
 import java.lang.Override;
+import java.lang.String;
 
 public final class ActivityDetailsBinding implements ViewBinding {
   @NonNull
   private final ConstraintLayout rootView;
 
-  private ActivityDetailsBinding(@NonNull ConstraintLayout rootView) {
+  @NonNull
+  public final LinearLayout detailsContent;
+
+  @NonNull
+  public final TextView petAgeGenderDetail;
+
+  @NonNull
+  public final TextView petBreedDetail;
+
+  @NonNull
+  public final TextView petDescriptionDetail;
+
+  @NonNull
+  public final ImageView petImageDetail;
+
+  @NonNull
+  public final TextView petNameDetail;
+
+  @NonNull
+  public final TextView petNotFoundText;
+
+  @NonNull
+  public final ImageView topBarLogo;
+
+  @NonNull
+  public final TextView topBarTitle;
+
+  private ActivityDetailsBinding(@NonNull ConstraintLayout rootView,
+      @NonNull LinearLayout detailsContent, @NonNull TextView petAgeGenderDetail,
+      @NonNull TextView petBreedDetail, @NonNull TextView petDescriptionDetail,
+      @NonNull ImageView petImageDetail, @NonNull TextView petNameDetail,
+      @NonNull TextView petNotFoundText, @NonNull ImageView topBarLogo,
+      @NonNull TextView topBarTitle) {
     this.rootView = rootView;
+    this.detailsContent = detailsContent;
+    this.petAgeGenderDetail = petAgeGenderDetail;
+    this.petBreedDetail = petBreedDetail;
+    this.petDescriptionDetail = petDescriptionDetail;
+    this.petImageDetail = petImageDetail;
+    this.petNameDetail = petNameDetail;
+    this.petNotFoundText = petNotFoundText;
+    this.topBarLogo = topBarLogo;
+    this.topBarTitle = topBarTitle;
   }
 
   @Override
@@ -43,10 +89,69 @@ public final class ActivityDetailsBinding implements ViewBinding {
 
   @NonNull
   public static ActivityDetailsBinding bind(@NonNull View rootView) {
-    if (rootView == null) {
-      throw new NullPointerException("rootView");
-    }
+    // The body of this method is generated in a way you would not otherwise write.
+    // This is done to optimize the compiled bytecode for size and performance.
+    int id;
+    missingId: {
+      id = R.id.details_content;
+      LinearLayout detailsContent = ViewBindings.findChildViewById(rootView, id);
+      if (detailsContent == null) {
+        break missingId;
+      }
 
-    return new ActivityDetailsBinding((ConstraintLayout) rootView);
+      id = R.id.pet_age_gender_detail;
+      TextView petAgeGenderDetail = ViewBindings.findChildViewById(rootView, id);
+      if (petAgeGenderDetail == null) {
+        break missingId;
+      }
+
+      id = R.id.pet_breed_detail;
+      TextView petBreedDetail = ViewBindings.findChildViewById(rootView, id);
+      if (petBreedDetail == null) {
+        break missingId;
+      }
+
+      id = R.id.pet_description_detail;
+      TextView petDescriptionDetail = ViewBindings.findChildViewById(rootView, id);
+      if (petDescriptionDetail == null) {
+        break missingId;
+      }
+
+      id = R.id.pet_image_detail;
+      ImageView petImageDetail = ViewBindings.findChildViewById(rootView, id);
+      if (petImageDetail == null) {
+        break missingId;
+      }
+
+      id = R.id.pet_name_detail;
+      TextView petNameDetail = ViewBindings.findChildViewById(rootView, id);
+      if (petNameDetail == null) {
+        break missingId;
+      }
+
+      id = R.id.pet_not_found_text;
+      TextView petNotFoundText = ViewBindings.findChildViewById(rootView, id);
+      if (petNotFoundText == null) {
+        break missingId;
+      }
+
+      id = R.id.top_bar_logo;
+      ImageView topBarLogo = ViewBindings.findChildViewById(rootView, id);
+      if (topBarLogo == null) {
+        break missingId;
+      }
+
+      id = R.id.top_bar_title;
+      TextView topBarTitle = ViewBindings.findChildViewById(rootView, id);
+      if (topBarTitle == null) {
+        break missingId;
+      }
+
+      return new ActivityDetailsBinding((ConstraintLayout) rootView, detailsContent,
+          petAgeGenderDetail, petBreedDetail, petDescriptionDetail, petImageDetail, petNameDetail,
+          petNotFoundText, topBarLogo, topBarTitle);
+    }
+    String missingId = rootView.getResources().getResourceName(id);
+    throw new NullPointerException("Missing required view with ID: ".concat(missingId));
   }
 }

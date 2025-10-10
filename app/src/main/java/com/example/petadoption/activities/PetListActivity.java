@@ -1,5 +1,6 @@
 package com.example.petadoption.activities;
 
+import android.content.Intent;
 import android.graphics.Typeface;
 import android.os.Bundle;
 import android.text.Spannable;
@@ -21,7 +22,7 @@ import com.example.petadoption.models.Pet;
 import java.util.List;
 import java.util.stream.Collectors;
 
-public class PetListActivity extends AppCompatActivity {
+public class PetListActivity extends AppCompatActivity implements PetListAdapter.OnPetClickListener {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -61,7 +62,21 @@ public class PetListActivity extends AppCompatActivity {
         // Set up RecyclerView
         RecyclerView recyclerView = findViewById(R.id.pets_recycler_view);
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
-        PetListAdapter adapter = new PetListAdapter(this, filteredPets);
+        PetListAdapter adapter = new PetListAdapter(this, filteredPets, this);
         recyclerView.setAdapter(adapter);
+    }
+
+    @Override
+    public void onPetClick(Pet pet) {
+        Intent intent = new Intent(this, DetailsActivity.class);
+        intent.putExtra("petId", pet.id);
+        startActivity(intent);
+        overridePendingTransition(R.anim.slide_up, R.anim.slide_out_up);
+    }
+
+    @Override
+    public void finish() {
+        super.finish();
+        overridePendingTransition(R.anim.slide_in_down, R.anim.slide_down);
     }
 }

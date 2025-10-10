@@ -20,7 +20,7 @@
 15-->[androidx.core:core:1.9.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\4428070d35b5908e2590b1f7977b0c86\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
 16
 17    <application
-17-->C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:5:5-39:19
+17-->C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:5:5-42:19
 18        android:allowBackup="true"
 18-->C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:6:9-35
 19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
@@ -88,28 +88,34 @@
 52-->C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:37:13-55
 53            android:exported="false" />
 53-->C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:38:13-37
-54
-55        <provider
-55-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
-56            android:name="androidx.startup.InitializationProvider"
-56-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
-57            android:authorities="com.example.petadoption.androidx-startup"
-57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
-58            android:exported="false" >
-58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
-59            <meta-data
-59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
-60                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
-61                android:value="androidx.startup" />
-61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+54        <activity
+54-->C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:39:9-41:40
+55            android:name="com.example.petadoption.activities.DetailsActivity"
+55-->C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:40:13-55
+56            android:exported="false" />
+56-->C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:41:13-37
+57
+58        <provider
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+59            android:name="androidx.startup.InitializationProvider"
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+60            android:authorities="com.example.petadoption.androidx-startup"
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+61            android:exported="false" >
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
 62            <meta-data
-62-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\2e6c2777d222b10edc4a57fc219227af\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
-63                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-63-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\2e6c2777d222b10edc4a57fc219227af\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+63                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
 64                android:value="androidx.startup" />
-64-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\2e6c2777d222b10edc4a57fc219227af\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
-65        </provider>
-66    </application>
-67
-68</manifest>
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\42a0b624719de7f264fd270db839c6e4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+65            <meta-data
+65-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\2e6c2777d222b10edc4a57fc219227af\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+66                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+66-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\2e6c2777d222b10edc4a57fc219227af\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+67                android:value="androidx.startup" />
+67-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\2e6c2777d222b10edc4a57fc219227af\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+68        </provider>
+69    </application>
+70
+71</manifest>

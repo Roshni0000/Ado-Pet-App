@@ -66,6 +66,7 @@ id bottom_view
 id cat_category_card
 id category_label
 id category_title
+id details_content
 id dog_category_card
 id email_edittext
 id email_label
@@ -82,9 +83,15 @@ id next_button
 id orange_box_container
 id password_edittext
 id password_label
+id pet_age_gender_detail
+id pet_breed_detail
+id pet_description_detail
 id pet_details
 id pet_image
+id pet_image_detail
 id pet_name
+id pet_name_detail
+id pet_not_found_text
 id pets_recycler_view
 id rehome_text
 id sign_in_text

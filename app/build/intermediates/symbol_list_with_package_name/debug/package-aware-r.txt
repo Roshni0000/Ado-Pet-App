@@ -3213,6 +3213,7 @@ id design_menu_item_action_area
 id design_menu_item_action_area_stub
 id design_menu_item_text
 id design_navigation_view
+id details_content
 id dialog_button
 id dimensions
 id direct
@@ -3413,9 +3414,15 @@ id path
 id pathRelative
 id peekHeight
 id percent
+id pet_age_gender_detail
+id pet_breed_detail
+id pet_description_detail
 id pet_details
 id pet_image
+id pet_image_detail
 id pet_name
+id pet_name_detail
+id pet_not_found_text
 id pets_recycler_view
 id pin
 id position

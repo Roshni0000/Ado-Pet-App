@@ -3212,6 +3212,7 @@ int id design_menu_item_action_area 0x7f090093
 int id design_menu_item_action_area_stub 0x7f090094
 int id design_menu_item_text 0x7f090095
 int id design_navigation_view 0x7f090096
+int id details_content 0x7f090213
 int id dialog_button 0x7f090097
 int id dimensions 0x7f090098
 int id direct 0x7f090099
@@ -3412,9 +3413,15 @@ int id path 0x7f090156
 int id pathRelative 0x7f090157
 int id peekHeight 0x7f090158
 int id percent 0x7f090159
+int id pet_age_gender_detail 0x7f090214
+int id pet_breed_detail 0x7f090215
+int id pet_description_detail 0x7f090216
 int id pet_details 0x7f09020f
 int id pet_image 0x7f090210
+int id pet_image_detail 0x7f090217
 int id pet_name 0x7f090211
+int id pet_name_detail 0x7f090218
+int id pet_not_found_text 0x7f090219
 int id pets_recycler_view 0x7f090212
 int id pin 0x7f09015a
 int id position 0x7f09015b

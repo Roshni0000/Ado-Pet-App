@@ -1,9 +1,5 @@
 [
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-27:/layout/activity_pet_list.xml",
-        "source": "com.example.petadoption.app-main-30:/layout/activity_pet_list.xml"
-    },
-    {
         "merged": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-mergeDebugResources-27:\\layout\\activity_welcome.xml",
         "source": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-main-30:\\layout\\activity_welcome.xml"
     },
@@ -14,6 +10,10 @@
     {
         "merged": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-mergeDebugResources-27:\\layout\\activity_signup.xml",
         "source": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-main-30:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "com.example.petadoption.app-mergeDebugResources-27:/layout/activity_details.xml",
+        "source": "com.example.petadoption.app-main-30:/layout/activity_details.xml"
     },
     {
         "merged": "C:\\Users\\1962s\\.gradle\\daemon\\9.0-milestone-1\\com.example.petadoption.app-mergeDebugResources-27:\\layout\\activity_login.xml",
