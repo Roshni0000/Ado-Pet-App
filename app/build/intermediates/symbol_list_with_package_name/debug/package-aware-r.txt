@@ -43,6 +43,7 @@ anim mtrl_bottom_sheet_slide_out
 anim mtrl_card_lowers_interpolator
 anim slide_down
 anim slide_in_down
+anim slide_in_from_bottom
 anim slide_in_left
 anim slide_in_right
 anim slide_out_left
@@ -1361,6 +1362,7 @@ color cardview_dark_background
 color cardview_light_background
 color cardview_shadow_end_color
 color cardview_shadow_start_color
+color dark_text
 color design_bottom_navigation_shadow_color
 color design_box_stroke_color
 color design_dark_default_color_background
@@ -1409,6 +1411,7 @@ color foreground_material_dark
 color foreground_material_light
 color highlighted_text_material_dark
 color highlighted_text_material_light
+color light_blue_gray_background
 color m3_appbar_overlay_color
 color m3_assist_chip_icon_tint_color
 color m3_assist_chip_stroke_color
@@ -2141,6 +2144,7 @@ dimen abc_text_size_subhead_material
 dimen abc_text_size_subtitle_material_toolbar
 dimen abc_text_size_title_material
 dimen abc_text_size_title_material_toolbar
+dimen animal_image_size
 dimen appcompat_dialog_background_inset
 dimen button_height
 dimen cardview_compat_inset_shadow
@@ -2218,6 +2222,7 @@ dimen hint_alpha_material_light
 dimen hint_pressed_alpha_material_dark
 dimen hint_pressed_alpha_material_light
 dimen image_size
+dimen image_size_welcome
 dimen item_touch_helper_max_drag_scroll_per_frame
 dimen item_touch_helper_swipe_escape_max_velocity
 dimen item_touch_helper_swipe_escape_velocity
@@ -2831,10 +2836,22 @@ dimen notification_small_icon_size_as_large
 dimen notification_subtext_size
 dimen notification_top_pad
 dimen notification_top_pad_large_text
+dimen offset_animal_x
+dimen offset_animal_y
+dimen offset_cat_x
+dimen offset_cat_y
+dimen offset_paw_x
+dimen offset_paw_y
+dimen orange_box_padding
+dimen orange_box_size
 dimen padding_large
 dimen padding_normal
+dimen paw_image_size
 dimen spacer_height_large
 dimen spacer_height_normal
+dimen spacer_height_welcome
+dimen text_size_adopet_welcome
+dimen text_size_welcome_message
 dimen tooltip_corner_radius
 dimen tooltip_horizontal_padding
 dimen tooltip_margin
@@ -2922,9 +2939,12 @@ drawable abc_textfield_search_activated_mtrl_alpha
 drawable abc_textfield_search_default_mtrl_alpha
 drawable abc_textfield_search_material
 drawable abc_vector_test
+drawable app_logo
 drawable avd_hide_password
 drawable avd_show_password
+drawable background_welcome_orange_box
 drawable bottom_shape_background
+drawable box__ui
 drawable btn_checkbox_checked_mtrl
 drawable btn_checkbox_checked_to_unchecked_mtrl_animation
 drawable btn_checkbox_unchecked_mtrl
@@ -2934,11 +2954,13 @@ drawable btn_radio_off_to_on_mtrl_animation
 drawable btn_radio_on_mtrl
 drawable btn_radio_on_to_off_mtrl_animation
 drawable button_background
+drawable cat
 drawable design_fab_background
 drawable design_ic_visibility
 drawable design_ic_visibility_off
 drawable design_password_eye
 drawable design_snackbar_background
+drawable dog
 drawable ic_arrow_back_black_24
 drawable ic_clear_black_24
 drawable ic_clock_black_24dp
@@ -3025,10 +3047,12 @@ drawable notification_template_icon_bg
 drawable notification_template_icon_low_bg
 drawable notification_tile_bg
 drawable notify_panel_notification_icon_bg
+drawable paw
 drawable rounded_edittext_background
 drawable test_level_drawable
 drawable tooltip_frame_dark
 drawable tooltip_frame_light
+font canva_sans_bold
 font more_sugar_regular
 font more_sugar_thin
 font poppins_bold
@@ -3105,6 +3129,7 @@ id actions
 id activity_chooser_view_content
 id add
 id adopet_text
+id adopt_button
 id alertTitle
 id aligned
 id all
@@ -3128,6 +3153,7 @@ id beginning
 id bestChoice
 id blocking
 id bottom
+id bottom_sheet_container
 id bottom_view
 id bounce
 id bounceBoth
@@ -3138,6 +3164,7 @@ id cache_measures
 id callMeasure
 id cancel_button
 id carryVelocity
+id category_label
 id center
 id centerCrop
 id centerInside
@@ -3255,6 +3282,9 @@ id ifRoom
 id ignore
 id ignoreRequest
 id image
+id image_cat_right
+id image_dog_left
+id image_paw
 id immediateStop
 id included
 id indeterminate
@@ -3278,6 +3308,7 @@ id list_item
 id login_button
 id login_cat_image
 id login_title
+id looking_for_title
 id m3_side_sheet
 id marquee
 id masked
@@ -3362,6 +3393,7 @@ id notification_main_column_container
 id off
 id on
 id onInterceptTouchReturnSwipe
+id orange_box_container
 id outline
 id outward
 id overshoot
@@ -3387,6 +3419,7 @@ id progress_horizontal
 id radio
 id ratio
 id rectangles
+id rehome_text
 id reverseSawtooth
 id right
 id rightToLeft
@@ -3509,6 +3542,8 @@ id title_template
 id toggle
 id top
 id topPanel
+id top_bar_logo
+id top_bar_title
 id touch_outside
 id transitionToEnd
 id transitionToStart
@@ -3658,6 +3693,7 @@ layout abc_tooltip
 layout activity_details
 layout activity_login
 layout activity_signup
+layout activity_welcome
 layout custom_dialog
 layout design_bottom_navigation_item
 layout design_bottom_sheet_dialog
@@ -3764,6 +3800,7 @@ string abc_shareactionprovider_share_with
 string abc_shareactionprovider_share_with_application
 string abc_toolbar_collapse_description
 string ado_pet
+string adopt_a_pet
 string already_have_account
 string androidx_startup
 string app_name
@@ -3774,10 +3811,13 @@ string bottomsheet_action_expand
 string bottomsheet_action_expand_halfway
 string bottomsheet_drag_handle_clicked
 string bottomsheet_drag_handle_content_description
+string cat
+string category
 string character_counter_content_description
 string character_counter_overflowed_content_description
 string character_counter_pattern
 string clear_text_end_icon_content_description
+string dog
 string email
 string error_a11y_label
 string error_icon_content_description
@@ -3896,6 +3936,7 @@ string path_password_eye
 string path_password_eye_mask_strike_through
 string path_password_eye_mask_visible
 string path_password_strike_through
+string rehome_adopt_text
 string search_menu_title
 string searchbar_scrolling_view_behavior
 string searchview_clear_text_content_description
@@ -3907,6 +3948,7 @@ string sign_in_to_continue
 string sign_up
 string status_bar_notification_info_overflow
 string welcome_to
+string what_are_you_looking_for
 style AlertDialog_AppCompat
 style AlertDialog_AppCompat_Light
 style Animation_AppCompat_Dialog

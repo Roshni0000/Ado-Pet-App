@@ -1,14 +1,15 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:2:1-29:12
-INJECTED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:2:1-29:12
-INJECTED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:2:1-29:12
-INJECTED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:2:1-29:12
+ADDED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:2:1-32:12
 MERGED from [androidx.databinding:viewbinding:8.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\dc309f1d2b6377dda5a8944e56d28f20\transformed\jetified-viewbinding-8.2.0\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.9.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\34c6d7c029804ae62222d073bc092fff\transformed\material-1.9.0\AndroidManifest.xml:17:1-26:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\277acb44cda5a039f8c9dd6e3f6ef4b6\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\36f5d57051deeec07ee10e777abdb601\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\7ff9ee7482a8dc9b9850645cff3f693b\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\7c9a346f0829635f6b7062ccc39f44bb\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\35bc342abfc051dea58cb49b4563e08f\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\db4c71753a0d8bdbf2369023d1201a49\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.activity:activity:1.6.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\28523d7a32b89e7d0e88f3d65d6f5ce8\transformed\jetified-activity-1.6.0\AndroidManifest.xml:17:1-22:12
@@ -33,7 +34,6 @@ MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\1962s\.gradle\
 MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\2e6c2777d222b10edc4a57fc219227af\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:17:1-37:12
 MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\ac79200d772206630b838c2257aa25b2\transformed\lifecycle-runtime-2.5.1\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.savedstate:savedstate:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\d0cdb2128c2f8dcebeba9a5ed321dc1f\transformed\jetified-savedstate-1.2.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\7c9a346f0829635f6b7062ccc39f44bb\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\837b61c9cc7410d5106975a5151fd797\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\c860d484550a1e9d6d1e79c260aea913\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\b93a88693195e0643c98e731fc5adad0\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
@@ -56,8 +56,8 @@ MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\1962s\.
 	xmlns:android
 		ADDED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:2:11-69
 application
-ADDED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:5:5-27:19
-INJECTED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:5:5-27:19
+ADDED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:5:5-30:19
+INJECTED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:5:5-30:19
 MERGED from [com.google.android.material:material:1.9.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\34c6d7c029804ae62222d073bc092fff\transformed\material-1.9.0\AndroidManifest.xml:24:5-20
 MERGED from [com.google.android.material:material:1.9.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\34c6d7c029804ae62222d073bc092fff\transformed\material-1.9.0\AndroidManifest.xml:24:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\277acb44cda5a039f8c9dd6e3f6ef4b6\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -116,6 +116,12 @@ ADDED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\
 		ADDED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:26:13-37
 	android:name
 		ADDED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:25:13-53
+activity#com.example.petadoption.activities.WelcomeActivity
+ADDED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:27:9-29:40
+	android:exported
+		ADDED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:29:13-37
+	android:name
+		ADDED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml:28:13-55
 uses-sdk
 INJECTED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\1962s\Desktop\ASK\Mini-Project\intent-skeleton\app\src\main\AndroidManifest.xml
@@ -130,6 +136,8 @@ MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\1962s\.gradl
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\36f5d57051deeec07ee10e777abdb601\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
 MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\7ff9ee7482a8dc9b9850645cff3f693b\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
 MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\7ff9ee7482a8dc9b9850645cff3f693b\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\7c9a346f0829635f6b7062ccc39f44bb\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\7c9a346f0829635f6b7062ccc39f44bb\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\35bc342abfc051dea58cb49b4563e08f\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\35bc342abfc051dea58cb49b4563e08f\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\db4c71753a0d8bdbf2369023d1201a49\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
@@ -178,8 +186,6 @@ MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] C:\Users\1962s\.gradle\
 MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\ac79200d772206630b838c2257aa25b2\transformed\lifecycle-runtime-2.5.1\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.savedstate:savedstate:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\d0cdb2128c2f8dcebeba9a5ed321dc1f\transformed\jetified-savedstate-1.2.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.savedstate:savedstate:1.2.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\d0cdb2128c2f8dcebeba9a5ed321dc1f\transformed\jetified-savedstate-1.2.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\7c9a346f0829635f6b7062ccc39f44bb\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\7c9a346f0829635f6b7062ccc39f44bb\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\837b61c9cc7410d5106975a5151fd797\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\837b61c9cc7410d5106975a5151fd797\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\1962s\.gradle\caches\9.0-milestone-1\transforms\c860d484550a1e9d6d1e79c260aea913\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41

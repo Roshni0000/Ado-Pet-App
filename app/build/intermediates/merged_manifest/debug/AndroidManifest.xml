@@ -39,6 +39,9 @@
         <activity
             android:name="com.example.petadoption.activities.LoginActivity"
             android:exported="false" />
+        <activity
+            android:name="com.example.petadoption.activities.WelcomeActivity"
+            android:exported="false" />
 
         <provider
             android:name="androidx.startup.InitializationProvider"
