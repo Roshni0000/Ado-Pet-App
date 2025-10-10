@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_color">#FDF5F1</color>
+    <color name="bottom_shape_color">#BF592B</color>
+    <color name="ado_pet_text_color">#E98A6E</color>
+    <color name="welcome_text_color">#808080</color> <!-- Gray -->
+    <color name="text_white">#FFFFFF</color>
+    <color name="textfield_background">#EDBEA4</color>
+    <color name="textfield_cursor_text">#BF592B</color>
+    <color name="button_background">#FE854F</color>
+</resources>

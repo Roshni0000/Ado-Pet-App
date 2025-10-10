@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PetAdoption</string>
+    <string name="welcome_to">Welcome to</string>
+    <string name="ado_pet">Ado-pet</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="next">Next</string>
+    <string name="already_have_account">Already have an account? </string>
+    <string name="sign_in">Sign in</string>
+</resources>

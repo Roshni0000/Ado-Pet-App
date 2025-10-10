@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ado_pet_text_color">#E98A6E</color>
+    <color name="background_color">#FDF5F1</color>
+    <color name="bottom_shape_color">#BF592B</color>
+    <color name="button_background">#FE854F</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="textfield_background">#EDBEA4</color>
+    <color name="textfield_cursor_text">#BF592B</color>
+    <color name="welcome_text_color">#808080</color>
+    <dimen name="button_height">50dp</dimen>
+    <dimen name="corner_radius_large">30dp</dimen>
+    <dimen name="corner_radius_normal">12dp</dimen>
+    <dimen name="image_size">200dp</dimen>
+    <dimen name="padding_large">32dp</dimen>
+    <dimen name="padding_normal">16dp</dimen>
+    <dimen name="spacer_height_large">32dp</dimen>
+    <dimen name="spacer_height_normal">16dp</dimen>
+    <string name="ado_pet">Ado-pet</string>
+    <string name="already_have_account">Already have an account? </string>
+    <string name="app_name">PetAdoption</string>
+    <string name="email">Email</string>
+    <string name="name">Name</string>
+    <string name="next">Next</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="welcome_to">Welcome to</string>
+    <style name="Theme.PetAdoption" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/button_background</item>
+        <item name="colorPrimaryVariant">@color/bottom_shape_color</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+        
+        <item name="colorSecondary">@color/ado_pet_text_color</item>
+        <item name="colorSecondaryVariant">@color/textfield_background</item>
+        <item name="colorOnSecondary">@color/textfield_cursor_text</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+    </style>
+</resources>

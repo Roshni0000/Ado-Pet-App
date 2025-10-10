@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- For more information on backup rules, see https://developer.android.com/guide/topics/data/autobackup#Rules -->
+    <exclude domain="database" path="pet_adoption.db" />
+    <exclude domain="sharedpref" path="pet_adoption_preferences.xml" />
+</full-backup-content>

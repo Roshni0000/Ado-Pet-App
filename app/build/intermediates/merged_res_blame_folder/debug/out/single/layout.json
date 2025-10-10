@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.petadoption.app-mergeDebugResources-27:/layout/activity_signup.xml",
+        "source": "com.example.petadoption.app-main-30:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.example.petadoption.app-mergeDebugResources-27:/layout/activity_details.xml",
+        "source": "com.example.petadoption.app-main-30:/layout/activity_details.xml"
+    }
+]
