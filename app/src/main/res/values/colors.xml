@@ -12,4 +12,8 @@
     <color name="light_blue_gray_background">#E8F0F2</color>
     <color name="primary_orange">#E65100</color>
     <color name="light_orange">#FFE0B2</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="orange">#FE854F</color>
+
 </resources>

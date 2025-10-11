@@ -5,10 +5,10 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageView;
-import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.cardview.widget.CardView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
@@ -22,13 +22,13 @@ public final class ActivityDetailsBinding implements ViewBinding {
   private final ConstraintLayout rootView;
 
   @NonNull
-  public final LinearLayout detailsContent;
-
-  @NonNull
   public final TextView petAgeGenderDetail;
 
   @NonNull
   public final TextView petBreedDetail;
+
+  @NonNull
+  public final CardView petCard;
 
   @NonNull
   public final TextView petDescriptionDetail;
@@ -49,15 +49,15 @@ public final class ActivityDetailsBinding implements ViewBinding {
   public final TextView topBarTitle;
 
   private ActivityDetailsBinding(@NonNull ConstraintLayout rootView,
-      @NonNull LinearLayout detailsContent, @NonNull TextView petAgeGenderDetail,
-      @NonNull TextView petBreedDetail, @NonNull TextView petDescriptionDetail,
+      @NonNull TextView petAgeGenderDetail, @NonNull TextView petBreedDetail,
+      @NonNull CardView petCard, @NonNull TextView petDescriptionDetail,
       @NonNull ImageView petImageDetail, @NonNull TextView petNameDetail,
       @NonNull TextView petNotFoundText, @NonNull ImageView topBarLogo,
       @NonNull TextView topBarTitle) {
     this.rootView = rootView;
-    this.detailsContent = detailsContent;
     this.petAgeGenderDetail = petAgeGenderDetail;
     this.petBreedDetail = petBreedDetail;
+    this.petCard = petCard;
     this.petDescriptionDetail = petDescriptionDetail;
     this.petImageDetail = petImageDetail;
     this.petNameDetail = petNameDetail;
@@ -93,12 +93,6 @@ public final class ActivityDetailsBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.details_content;
-      LinearLayout detailsContent = ViewBindings.findChildViewById(rootView, id);
-      if (detailsContent == null) {
-        break missingId;
-      }
-
       id = R.id.pet_age_gender_detail;
       TextView petAgeGenderDetail = ViewBindings.findChildViewById(rootView, id);
       if (petAgeGenderDetail == null) {
@@ -108,6 +102,12 @@ public final class ActivityDetailsBinding implements ViewBinding {
       id = R.id.pet_breed_detail;
       TextView petBreedDetail = ViewBindings.findChildViewById(rootView, id);
       if (petBreedDetail == null) {
+        break missingId;
+      }
+
+      id = R.id.pet_card;
+      CardView petCard = ViewBindings.findChildViewById(rootView, id);
+      if (petCard == null) {
         break missingId;
       }
 
@@ -147,8 +147,8 @@ public final class ActivityDetailsBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityDetailsBinding((ConstraintLayout) rootView, detailsContent,
-          petAgeGenderDetail, petBreedDetail, petDescriptionDetail, petImageDetail, petNameDetail,
+      return new ActivityDetailsBinding((ConstraintLayout) rootView, petAgeGenderDetail,
+          petBreedDetail, petCard, petDescriptionDetail, petImageDetail, petNameDetail,
           petNotFoundText, topBarLogo, topBarTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);

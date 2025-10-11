@@ -9,8 +9,9 @@ public class Pet {
     public String gender;
     public String description;
     public int imageUrl;
+    public String city;
 
-    public Pet(int id, String name, String species, String breed, int age, String gender, String description, int imageUrl) {
+    public Pet(int id, String name, String species, String breed, int age, String gender, String description, int imageUrl, String city) {
         this.id = id;
         this.name = name;
         this.species = species;
@@ -19,5 +20,6 @@ public class Pet {
         this.gender = gender;
         this.description = description;
         this.imageUrl = imageUrl;
+        this.city = city;
     }
 }

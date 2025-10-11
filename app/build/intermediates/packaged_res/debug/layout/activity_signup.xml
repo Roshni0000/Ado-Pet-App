@@ -10,27 +10,28 @@
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:minHeight="?attr/actionBarSize"
         tools:context=".activities.SignupActivity">
 
         <View
             android:id="@+id/bottom_view"
-            android:layout_width="412dp"
-            android:layout_height="586dp"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
             android:background="@drawable/bottom_shape_background"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintHeight_percent="0.8"
+            app:layout_constraintHeight_percent="0.75"
             app:layout_constraintStart_toStartOf="parent" />
 
         <TextView
             android:id="@+id/welcome_text"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
+            android:layout_marginTop="24dp"
             android:fontFamily="@font/poppins_regular"
             android:text="@string/welcome_to"
             android:textColor="@color/welcome_text_color"
-            android:textSize="18sp"
+            android:textSize="16sp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
@@ -42,7 +43,7 @@
             android:fontFamily="@font/more_sugar_regular"
             android:text="@string/ado_pet"
             android:textColor="@color/ado_pet_text_color"
-            android:textSize="48sp"
+            android:textSize="40sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -50,163 +51,202 @@
 
         <ImageView
             android:id="@+id/login_cat_image"
-            android:layout_width="@dimen/image_size"
-            android:layout_height="@dimen/image_size"
-            android:layout_marginBottom="16dp"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="8dp"
             android:src="@drawable/login_cat"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/adopet_text"
-            android:translationY="20dp"/>
+            app:layout_constraintTop_toBottomOf="@id/adopet_text" />
 
         <TextView
             android:id="@+id/signup_title"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="16dp"
             android:fontFamily="@font/poppins_bold"
             android:text="@string/sign_up"
             android:textColor="@color/text_white"
-            android:textSize="24sp"
+            android:textSize="22sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/login_cat_image"
-            android:layout_marginStart="32dp"
-            android:layout_marginEnd="32dp"
-            android:translationY="20dp"/>
+            app:layout_constraintTop_toBottomOf="@id/login_cat_image" />
 
         <TextView
             android:id="@+id/name_label"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="12dp"
             android:fontFamily="@font/poppins_bold"
             android:text="@string/name"
             android:textColor="@color/text_white"
+            android:textSize="13sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/signup_title"
-            android:layout_marginStart="32dp"
-            android:layout_marginEnd="32dp"
-            android:translationY="20dp"/>
+            app:layout_constraintTop_toBottomOf="@id/signup_title" />
 
         <EditText
             android:id="@+id/name_edittext"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="6dp"
             android:background="@drawable/rounded_edittext_background"
             android:fontFamily="@font/poppins_regular"
             android:inputType="textCapWords"
             android:padding="12dp"
             android:textColor="@color/textfield_cursor_text"
             android:textColorHint="@color/textfield_cursor_text"
+            android:textSize="14sp"
+            android:imeOptions="actionNext"
+            android:nextFocusForward="@id/email_edittext"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/name_label"
-            android:layout_marginStart="32dp"
-            android:layout_marginEnd="32dp"
-            android:layout_marginTop="8dp"
-            android:translationY="20dp"
-            android:imeOptions="actionNext"
-            android:nextFocusForward="@id/email_edittext"/>
+            app:layout_constraintTop_toBottomOf="@id/name_label" />
 
         <TextView
             android:id="@+id/email_label"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="10dp"
             android:fontFamily="@font/poppins_bold"
             android:text="@string/email"
             android:textColor="@color/text_white"
+            android:textSize="13sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/name_edittext"
-            android:layout_marginStart="32dp"
-            android:layout_marginEnd="32dp"
-            android:translationY="20dp"/>
+            app:layout_constraintTop_toBottomOf="@id/name_edittext" />
 
         <EditText
             android:id="@+id/email_edittext"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="6dp"
             android:background="@drawable/rounded_edittext_background"
             android:fontFamily="@font/poppins_regular"
             android:inputType="textEmailAddress"
             android:padding="12dp"
             android:textColor="@color/textfield_cursor_text"
             android:textColorHint="@color/textfield_cursor_text"
+            android:textSize="14sp"
+            android:imeOptions="actionNext"
+            android:nextFocusForward="@id/password_edittext"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/email_label"
-            android:layout_marginStart="32dp"
-            android:layout_marginEnd="32dp"
-            android:layout_marginTop="8dp"
-            android:translationY="20dp"
-            android:imeOptions="actionNext"
-            android:nextFocusForward="@id/password_edittext"/>
+            app:layout_constraintTop_toBottomOf="@id/email_label" />
 
         <TextView
             android:id="@+id/password_label"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="10dp"
             android:fontFamily="@font/poppins_bold"
             android:text="@string/password"
             android:textColor="@color/text_white"
+            android:textSize="13sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/email_edittext"
-            android:layout_marginStart="32dp"
-            android:layout_marginEnd="32dp"
-            android:translationY="20dp"/>
+            app:layout_constraintTop_toBottomOf="@id/email_edittext" />
 
         <EditText
             android:id="@+id/password_edittext"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="6dp"
             android:background="@drawable/rounded_edittext_background"
             android:fontFamily="@font/poppins_regular"
             android:inputType="textPassword"
             android:padding="12dp"
             android:textColor="@color/textfield_cursor_text"
             android:textColorHint="@color/textfield_cursor_text"
+            android:textSize="14sp"
+            android:imeOptions="actionNext"
+            android:nextFocusForward="@id/confirm_password_edittext"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/password_label"
-            android:layout_marginStart="32dp"
-            android:layout_marginEnd="32dp"
-            android:layout_marginTop="8dp"
-            android:translationY="20dp"
+            app:layout_constraintTop_toBottomOf="@id/password_label" />
+
+        <TextView
+            android:id="@+id/confirm_password_label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="@string/confirm_password"
+            android:textColor="@color/text_white"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/password_edittext" />
+
+        <EditText
+            android:id="@+id/confirm_password_edittext"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/rounded_edittext_background"
+            android:fontFamily="@font/poppins_regular"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColor="@color/textfield_cursor_text"
+            android:textColorHint="@color/textfield_cursor_text"
+            android:textSize="14sp"
             android:imeOptions="actionGo"
-            android:nextFocusForward="@id/next_button"/>
+            android:nextFocusForward="@id/next_button"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/confirm_password_label" />
 
         <Button
             android:id="@+id/next_button"
             android:layout_width="0dp"
-            android:layout_height="@dimen/button_height"
+            android:layout_height="50dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="16dp"
             android:background="@drawable/button_background"
             android:fontFamily="@font/poppins_regular"
             android:text="@string/next"
             android:textAllCaps="false"
             android:textColor="@color/text_white"
-            android:textSize="18sp"
+            android:textSize="16sp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/password_edittext"
-            android:layout_marginStart="32dp"
-            android:layout_marginEnd="32dp"
-            android:layout_marginTop="16dp"
-            android:translationY="20dp"/>
+            app:layout_constraintTop_toBottomOf="@id/confirm_password_edittext" />
 
         <LinearLayout
+            android:id="@+id/login_link_container"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="24dp"
             android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/next_button"
-            android:layout_marginTop="16dp"
-            android:translationY="20dp">
+            app:layout_constraintTop_toBottomOf="@id/next_button">
 
             <TextView
                 android:layout_width="wrap_content"
@@ -214,17 +254,19 @@
                 android:fontFamily="@font/poppins_regular"
                 android:text="@string/already_have_account"
                 android:textColor="@color/text_white"
-                android:textSize="14sp" />
+                android:textSize="13sp" />
 
             <TextView
                 android:id="@+id/sign_in_text"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
                 android:fontFamily="@font/poppins_bold"
                 android:text="@string/sign_in"
                 android:textColor="@color/text_white"
-                android:textSize="14sp"
+                android:textSize="13sp"
                 android:textStyle="bold" />
+
         </LinearLayout>
 
     </androidx.constraintlayout.widget.ConstraintLayout>

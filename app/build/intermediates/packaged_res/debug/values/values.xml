@@ -2,16 +2,19 @@
 <resources>
     <color name="ado_pet_text_color">#E98A6E</color>
     <color name="background_color">#FDF5F1</color>
+    <color name="black">#000000</color>
     <color name="bottom_shape_color">#BF592B</color>
     <color name="button_background">#FE854F</color>
     <color name="dark_text">#FF2C2C2C</color>
     <color name="light_blue_gray_background">#E8F0F2</color>
     <color name="light_orange">#FFE0B2</color>
+    <color name="orange">#FE854F</color>
     <color name="primary_orange">#E65100</color>
     <color name="text_white">#FFFFFF</color>
     <color name="textfield_background">#EDBEA4</color>
     <color name="textfield_cursor_text">#BF592B</color>
     <color name="welcome_text_color">#808080</color>
+    <color name="white">#FFFFFF</color>
     <dimen name="animal_image_size">120dp</dimen>
     <dimen name="button_height">50dp</dimen>
     <dimen name="corner_radius_large">30dp</dimen>
@@ -37,9 +40,10 @@
     <string name="ado_pet">Ado-pet</string>
     <string name="adopt_a_pet">Adopt a pet</string>
     <string name="already_have_account">Already have an account? </string>
-    <string name="app_name">PetAdoption</string>
+    <string name="app_name">Ado-Pet</string>
     <string name="cat">CAT</string>
     <string name="category">Category:</string>
+    <string name="confirm_password">Confirm Password</string>
     <string name="dog">DOG</string>
     <string name="email">Email</string>
     <string name="forgot_password">Forgot Password?</string>

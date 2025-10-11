@@ -7,6 +7,7 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ImageView;
+import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
@@ -29,6 +30,12 @@ public final class ActivitySignupBinding implements ViewBinding {
   public final View bottomView;
 
   @NonNull
+  public final EditText confirmPasswordEdittext;
+
+  @NonNull
+  public final TextView confirmPasswordLabel;
+
+  @NonNull
   public final EditText emailEdittext;
 
   @NonNull
@@ -36,6 +43,9 @@ public final class ActivitySignupBinding implements ViewBinding {
 
   @NonNull
   public final ImageView loginCatImage;
+
+  @NonNull
+  public final LinearLayout loginLinkContainer;
 
   @NonNull
   public final EditText nameEdittext;
@@ -62,17 +72,22 @@ public final class ActivitySignupBinding implements ViewBinding {
   public final TextView welcomeText;
 
   private ActivitySignupBinding(@NonNull ScrollView rootView, @NonNull TextView adopetText,
-      @NonNull View bottomView, @NonNull EditText emailEdittext, @NonNull TextView emailLabel,
-      @NonNull ImageView loginCatImage, @NonNull EditText nameEdittext, @NonNull TextView nameLabel,
-      @NonNull Button nextButton, @NonNull EditText passwordEdittext,
+      @NonNull View bottomView, @NonNull EditText confirmPasswordEdittext,
+      @NonNull TextView confirmPasswordLabel, @NonNull EditText emailEdittext,
+      @NonNull TextView emailLabel, @NonNull ImageView loginCatImage,
+      @NonNull LinearLayout loginLinkContainer, @NonNull EditText nameEdittext,
+      @NonNull TextView nameLabel, @NonNull Button nextButton, @NonNull EditText passwordEdittext,
       @NonNull TextView passwordLabel, @NonNull TextView signInText, @NonNull TextView signupTitle,
       @NonNull TextView welcomeText) {
     this.rootView = rootView;
     this.adopetText = adopetText;
     this.bottomView = bottomView;
+    this.confirmPasswordEdittext = confirmPasswordEdittext;
+    this.confirmPasswordLabel = confirmPasswordLabel;
     this.emailEdittext = emailEdittext;
     this.emailLabel = emailLabel;
     this.loginCatImage = loginCatImage;
+    this.loginLinkContainer = loginLinkContainer;
     this.nameEdittext = nameEdittext;
     this.nameLabel = nameLabel;
     this.nextButton = nextButton;
@@ -122,6 +137,18 @@ public final class ActivitySignupBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.confirm_password_edittext;
+      EditText confirmPasswordEdittext = ViewBindings.findChildViewById(rootView, id);
+      if (confirmPasswordEdittext == null) {
+        break missingId;
+      }
+
+      id = R.id.confirm_password_label;
+      TextView confirmPasswordLabel = ViewBindings.findChildViewById(rootView, id);
+      if (confirmPasswordLabel == null) {
+        break missingId;
+      }
+
       id = R.id.email_edittext;
       EditText emailEdittext = ViewBindings.findChildViewById(rootView, id);
       if (emailEdittext == null) {
@@ -137,6 +164,12 @@ public final class ActivitySignupBinding implements ViewBinding {
       id = R.id.login_cat_image;
       ImageView loginCatImage = ViewBindings.findChildViewById(rootView, id);
       if (loginCatImage == null) {
+        break missingId;
+      }
+
+      id = R.id.login_link_container;
+      LinearLayout loginLinkContainer = ViewBindings.findChildViewById(rootView, id);
+      if (loginLinkContainer == null) {
         break missingId;
       }
 
@@ -188,9 +221,10 @@ public final class ActivitySignupBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivitySignupBinding((ScrollView) rootView, adopetText, bottomView, emailEdittext,
-          emailLabel, loginCatImage, nameEdittext, nameLabel, nextButton, passwordEdittext,
-          passwordLabel, signInText, signupTitle, welcomeText);
+      return new ActivitySignupBinding((ScrollView) rootView, adopetText, bottomView,
+          confirmPasswordEdittext, confirmPasswordLabel, emailEdittext, emailLabel, loginCatImage,
+          loginLinkContainer, nameEdittext, nameLabel, nextButton, passwordEdittext, passwordLabel,
+          signInText, signupTitle, welcomeText);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

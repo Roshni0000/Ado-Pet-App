@@ -25,10 +25,10 @@ public final class ActivityWelcomeBinding implements ViewBinding {
   private final ConstraintLayout rootView;
 
   @NonNull
-  public final Button adoptButton;
+  public final LinearLayout bottomSheetContainer;
 
   @NonNull
-  public final LinearLayout bottomSheetContainer;
+  public final Button btnViewNotesWelcome;
 
   @NonNull
   public final CardView catCategoryCard;
@@ -38,6 +38,12 @@ public final class ActivityWelcomeBinding implements ViewBinding {
 
   @NonNull
   public final CardView dogCategoryCard;
+
+  @NonNull
+  public final ImageButton filterButton;
+
+  @NonNull
+  public final Button getStartedButton;
 
   @NonNull
   public final ImageView imageCatRight;
@@ -66,19 +72,23 @@ public final class ActivityWelcomeBinding implements ViewBinding {
   @NonNull
   public final TextView topBarTitle;
 
-  private ActivityWelcomeBinding(@NonNull ConstraintLayout rootView, @NonNull Button adoptButton,
-      @NonNull LinearLayout bottomSheetContainer, @NonNull CardView catCategoryCard,
-      @NonNull TextView categoryLabel, @NonNull CardView dogCategoryCard,
-      @NonNull ImageView imageCatRight, @NonNull ImageView imageDogLeft,
-      @NonNull ImageView imagePaw, @NonNull TextView lookingForTitle,
-      @NonNull ImageButton mapButton, @NonNull ConstraintLayout orangeBoxContainer,
-      @NonNull TextView rehomeText, @NonNull ImageView topBarLogo, @NonNull TextView topBarTitle) {
+  private ActivityWelcomeBinding(@NonNull ConstraintLayout rootView,
+      @NonNull LinearLayout bottomSheetContainer, @NonNull Button btnViewNotesWelcome,
+      @NonNull CardView catCategoryCard, @NonNull TextView categoryLabel,
+      @NonNull CardView dogCategoryCard, @NonNull ImageButton filterButton,
+      @NonNull Button getStartedButton, @NonNull ImageView imageCatRight,
+      @NonNull ImageView imageDogLeft, @NonNull ImageView imagePaw,
+      @NonNull TextView lookingForTitle, @NonNull ImageButton mapButton,
+      @NonNull ConstraintLayout orangeBoxContainer, @NonNull TextView rehomeText,
+      @NonNull ImageView topBarLogo, @NonNull TextView topBarTitle) {
     this.rootView = rootView;
-    this.adoptButton = adoptButton;
     this.bottomSheetContainer = bottomSheetContainer;
+    this.btnViewNotesWelcome = btnViewNotesWelcome;
     this.catCategoryCard = catCategoryCard;
     this.categoryLabel = categoryLabel;
     this.dogCategoryCard = dogCategoryCard;
+    this.filterButton = filterButton;
+    this.getStartedButton = getStartedButton;
     this.imageCatRight = imageCatRight;
     this.imageDogLeft = imageDogLeft;
     this.imagePaw = imagePaw;
@@ -117,15 +127,15 @@ public final class ActivityWelcomeBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.adopt_button;
-      Button adoptButton = ViewBindings.findChildViewById(rootView, id);
-      if (adoptButton == null) {
-        break missingId;
-      }
-
       id = R.id.bottom_sheet_container;
       LinearLayout bottomSheetContainer = ViewBindings.findChildViewById(rootView, id);
       if (bottomSheetContainer == null) {
+        break missingId;
+      }
+
+      id = R.id.btn_view_notes_welcome;
+      Button btnViewNotesWelcome = ViewBindings.findChildViewById(rootView, id);
+      if (btnViewNotesWelcome == null) {
         break missingId;
       }
 
@@ -144,6 +154,18 @@ public final class ActivityWelcomeBinding implements ViewBinding {
       id = R.id.dog_category_card;
       CardView dogCategoryCard = ViewBindings.findChildViewById(rootView, id);
       if (dogCategoryCard == null) {
+        break missingId;
+      }
+
+      id = R.id.filter_button;
+      ImageButton filterButton = ViewBindings.findChildViewById(rootView, id);
+      if (filterButton == null) {
+        break missingId;
+      }
+
+      id = R.id.get_started_button;
+      Button getStartedButton = ViewBindings.findChildViewById(rootView, id);
+      if (getStartedButton == null) {
         break missingId;
       }
 
@@ -201,10 +223,10 @@ public final class ActivityWelcomeBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityWelcomeBinding((ConstraintLayout) rootView, adoptButton,
-          bottomSheetContainer, catCategoryCard, categoryLabel, dogCategoryCard, imageCatRight,
-          imageDogLeft, imagePaw, lookingForTitle, mapButton, orangeBoxContainer, rehomeText,
-          topBarLogo, topBarTitle);
+      return new ActivityWelcomeBinding((ConstraintLayout) rootView, bottomSheetContainer,
+          btnViewNotesWelcome, catCategoryCard, categoryLabel, dogCategoryCard, filterButton,
+          getStartedButton, imageCatRight, imageDogLeft, imagePaw, lookingForTitle, mapButton,
+          orangeBoxContainer, rehomeText, topBarLogo, topBarTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

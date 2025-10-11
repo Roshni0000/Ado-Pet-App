@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">PetAdoption</string>
+    <string name="app_name">Ado-Pet</string>
     <string name="welcome_to">Welcome to</string>
     <string name="ado_pet">Ado-pet</string>
     <string name="sign_up">Sign Up</string>
@@ -22,4 +22,5 @@
     <string name="category">Category:</string>
     <string name="dog">DOG</string>
     <string name="cat">CAT</string>
+    <string name="confirm_password">Confirm Password</string>
 </resources>

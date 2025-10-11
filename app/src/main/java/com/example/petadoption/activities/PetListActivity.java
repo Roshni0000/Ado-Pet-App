@@ -30,16 +30,22 @@ public class PetListActivity extends AppCompatActivity implements PetListAdapter
         setContentView(R.layout.activity_pet_list);
 
         String category = getIntent().getStringExtra("category");
-        if (category == null) {
-            category = "All";
+        String filterBreed = getIntent().getStringExtra("filter_breed");
+        String filterAge = getIntent().getStringExtra("filter_age");
+        String filterGender = getIntent().getStringExtra("filter_gender");
+        String filterCategory = getIntent().getStringExtra("filter_category");
+
+        if (category != null) {
+            filterCategory = category;
         }
 
         // Set up the styled title
         TextView categoryTitle = findViewById(R.id.category_title);
-        String titlePrefix = "Pets in category: ";
-        SpannableStringBuilder titleBuilder = new SpannableStringBuilder(titlePrefix + category);
+        String titlePrefix = category != null ? "Pets in category: " : "Filtered Pets: ";
+        String titleSuffix = category != null ? category : "Results";
+        SpannableStringBuilder titleBuilder = new SpannableStringBuilder(titlePrefix + titleSuffix);
 
-        // Style for the category part
+        // Style for the suffix part
         Typeface moreSugarFont = ResourcesCompat.getFont(this, R.font.more_sugar_regular);
         int orangeColor = ContextCompat.getColor(this, R.color.bottom_shape_color);
         titleBuilder.setSpan(new ForegroundColorSpan(orangeColor), titlePrefix.length(), titleBuilder.length(), Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
@@ -52,12 +58,8 @@ public class PetListActivity extends AppCompatActivity implements PetListAdapter
 
         categoryTitle.setText(titleBuilder);
 
-        final String finalCategory = category;
-
-        // Filter pets based on category
-        List<Pet> filteredPets = PetDataSource.getDummyPets().stream()
-                .filter(pet -> pet.species.equalsIgnoreCase(finalCategory))
-                .collect(Collectors.toList());
+        // Filter pets based on filters
+        List<Pet> filteredPets = PetDataSource.getFilteredPets(filterBreed, filterAge, filterGender, filterCategory);
 
         // Set up RecyclerView
         RecyclerView recyclerView = findViewById(R.id.pets_recycler_view);
@@ -68,8 +70,10 @@ public class PetListActivity extends AppCompatActivity implements PetListAdapter
 
     @Override
     public void onPetClick(Pet pet) {
-        Intent intent = new Intent(this, DetailsActivity.class);
-        intent.putExtra("petId", pet.id);
+        Intent intent = new Intent(this, BreedDetailsActivity.class);
+        intent.putExtra("breed", pet.breed);
+        intent.putExtra("category", pet.species);
+        intent.putExtra("pet_id", String.valueOf(pet.id));
         startActivity(intent);
         overridePendingTransition(R.anim.slide_up, R.anim.slide_out_up);
     }
