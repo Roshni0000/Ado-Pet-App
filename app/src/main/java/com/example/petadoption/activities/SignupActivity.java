@@ -1,5 +1,14 @@
 package com.example.petadoption.activities;
 
+import com.google.firebase.FirebaseApp;
+import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseUser;
+import com.google.firebase.firestore.FirebaseFirestore;
+import java.util.HashMap;
+import java.util.Map;
+
+import android.util.Log;
+import android.widget.Toast;
 import android.Manifest;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
@@ -8,11 +17,9 @@ import android.content.pm.PackageManager;
 import android.os.Build;
 import android.os.Bundle;
 import android.util.Patterns;
-import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,7 +27,7 @@ import androidx.core.app.NotificationCompat;
 import androidx.core.app.NotificationManagerCompat;
 
 import com.example.petadoption.R;
-
+import java.util.Objects;
 import java.util.regex.Pattern;
 
 public class SignupActivity extends AppCompatActivity {
@@ -38,7 +45,20 @@ public class SignupActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        FirebaseApp.initializeApp(this);
+        FirebaseFirestore db = FirebaseFirestore.getInstance();
+        Log.d("FirebaseTest", "Firestore initialized successfully");
+        FirebaseAuth mAuth = FirebaseAuth.getInstance();
+
         super.onCreate(savedInstanceState);
+        if (mAuth.getCurrentUser() != null) {
+            // User is already logged in, skip signup/login
+            Intent intent = new Intent(SignupActivity.this, WelcomeActivity.class);
+            startActivity(intent);
+            finish();
+            return;
+        }
+
         setContentView(R.layout.activity_signup);
 
         nameEditText = findViewById(R.id.name_edittext);
@@ -53,8 +73,18 @@ public class SignupActivity extends AppCompatActivity {
 
         // Navigate to Login screen
         signInText.setOnClickListener(v -> {
-            Intent intent = new Intent(SignupActivity.this, LoginActivity.class);
-            startActivity(intent);
+            FirebaseUser currentUser = FirebaseAuth.getInstance().getCurrentUser();
+            if (currentUser != null) {
+                // User already logged in
+                Intent intent = new Intent(SignupActivity.this, WelcomeActivity.class);
+                intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+                startActivity(intent);
+                finish();
+            }
+            else{
+                Intent intent = new Intent(SignupActivity.this, LoginActivity.class);
+                startActivity(intent);
+            }
             overridePendingTransition(R.anim.slide_up, R.anim.slide_out_up);
         });
 
@@ -68,9 +98,41 @@ public class SignupActivity extends AppCompatActivity {
             if (validateInput(name, email, password, confirmPassword)) {
                 showWelcomeNotification();
 
+                mAuth.createUserWithEmailAndPassword(email, password)
+                        .addOnCompleteListener(task -> {
+                            if (task.isSuccessful()) {
+                                FirebaseUser user = mAuth.getCurrentUser();
+                                String userId = user.getUid();
+
+                                // Prepare user data
+                                Map<String, Object> userData = new HashMap<>();
+                                userData.put("name", name);
+                                userData.put("email", email);
+                                userData.put("createdAt", System.currentTimeMillis());
+
+                                // Store user data in Firestore
+                                db.collection("users").document(userId)
+                                        .set(userData)
+                                        .addOnSuccessListener(aVoid -> {
+                                            Toast.makeText(SignupActivity.this, "Registration successful!", Toast.LENGTH_SHORT).show();
+
+                                            // Move to login page
+                                            Intent intent = new Intent(SignupActivity.this, LoginActivity.class);
+                                            startActivity(intent);
+                                            finish();
+                                        })
+                                        .addOnFailureListener(e -> {
+                                            Toast.makeText(SignupActivity.this, "Firestore error: " + e.getMessage(), Toast.LENGTH_SHORT).show();
+                                        });
+
+                            } else {
+                                Toast.makeText(this, "Error: " + Objects.requireNonNull(task.getException()).getMessage(), Toast.LENGTH_SHORT).show();
+                            }
+                        });
+
                 Toast.makeText(SignupActivity.this, "Account Created Successfully!", Toast.LENGTH_SHORT).show();
 
-                Intent intent = new Intent(SignupActivity.this, WelcomeActivity.class);
+                Intent intent = new Intent(SignupActivity.this, LoginActivity.class);
                 startActivity(intent);
 
                 try {
@@ -79,6 +141,7 @@ public class SignupActivity extends AppCompatActivity {
 
                 finish();
             }
+
         });
     }
 
@@ -135,6 +198,10 @@ public class SignupActivity extends AppCompatActivity {
         passwordEditText.setError(null);
         confirmPasswordEditText.setError(null);
 
+        if (email.isEmpty() || password.isEmpty() || confirmPassword.isEmpty()){
+            Toast.makeText(this, "Please fill all the fields.", Toast.LENGTH_SHORT).show();
+            return false;
+        }
         if (name.isEmpty() || name.length() < 3) {
             nameEditText.setError("Name must be at least 3 characters");
             nameEditText.requestFocus();
@@ -161,6 +228,7 @@ public class SignupActivity extends AppCompatActivity {
             confirmPasswordEditText.requestFocus();
             return false;
         }
+
         return true;
     }
 

@@ -1,54 +1,54 @@
 [
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/item_note.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/item_note.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/activity_details.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/activity_details.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/activity_pet_notes.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/activity_pet_notes.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/activity_signup.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/activity_signup.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/activity_pet_list.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/activity_pet_list.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/activity_breed_details.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/activity_breed_details.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/activity_signup.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/activity_signup.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/activity_map.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/activity_map.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/activity_map.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/activity_map.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/activity_pet_notes.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/activity_pet_notes.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/activity_login.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/activity_login.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/activity_login.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/activity_login.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/custom_info_window.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/custom_info_window.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/dialog_filter.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/dialog_filter.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/activity_welcome.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/activity_welcome.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/item_note.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/item_note.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/activity_breed_details.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/activity_breed_details.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/activity_welcome.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/activity_welcome.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/list_item_pet.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/list_item_pet.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/list_item_pet.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/list_item_pet.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/dialog_filter.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/dialog_filter.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/activity_pet_list.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/activity_pet_list.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/activity_pet_search_form.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/activity_pet_search_form.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/activity_pet_search_form.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/activity_pet_search_form.xml"
     },
     {
-        "merged": "com.example.petadoption.app-mergeDebugResources-29:/layout/activity_details.xml",
-        "source": "com.example.petadoption.app-main-32:/layout/activity_details.xml"
+        "merged": "com.example.petadoption.app-mergeDebugResources-38:/layout/custom_info_window.xml",
+        "source": "com.example.petadoption.app-main-41:/layout/custom_info_window.xml"
     }
 ]

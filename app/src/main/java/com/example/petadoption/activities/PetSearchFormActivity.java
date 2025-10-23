@@ -14,6 +14,7 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.petadoption.R;
+import com.example.petadoption.utils.FirestoreHelper;
 
 public class PetSearchFormActivity extends AppCompatActivity {
 
@@ -43,6 +44,10 @@ public class PetSearchFormActivity extends AppCompatActivity {
 
         // Handle button click with confirmation dialog
         btnFindPet.setOnClickListener(v -> {
+            FirestoreHelper helper = new FirestoreHelper();
+            String selectedCity = spinnerLocation.getSelectedItem().toString();
+            helper.addPetSearch(selectedCity);
+
             String location = spinnerLocation.getSelectedItem().toString();
             String size = spinnerSize.getSelectedItem().toString();
             String age = spinnerAge.getSelectedItem().toString();

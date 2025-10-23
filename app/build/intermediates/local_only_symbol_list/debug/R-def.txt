@@ -49,6 +49,7 @@ dimen text_size_adopet_welcome
 dimen text_size_welcome_message
 drawable app_logo
 drawable background_welcome_orange_box
+drawable baseline_logout_24
 drawable bottom_shape_background
 drawable box__ui
 drawable button_background
@@ -125,6 +126,7 @@ id login_button
 id login_cat_image
 id login_link_container
 id login_title
+id logout_button
 id looking_for_title
 id mapView
 id map_button
@@ -192,10 +194,16 @@ string confirm_password
 string dog
 string email
 string forgot_password
+string gcm_defaultSenderId
+string google_api_key
+string google_app_id
+string google_crash_reporting_api_key
+string google_storage_bucket
 string login
 string name
 string next
 string password
+string project_id
 string rehome_adopt_text
 string sign_in
 string sign_in_to_continue

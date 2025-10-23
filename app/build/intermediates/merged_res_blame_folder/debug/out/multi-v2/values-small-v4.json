@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.petadoption.app-mergeDebugResources-28:/values-small-v4/values-small-v4.xml",
+            "outputFile": "com.example.petadoption.app-mergeDebugResources-37:/values-small-v4/values-small-v4.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Sai\\.gradle\\caches\\9.0-milestone-1\\transforms\\34c6d7c029804ae62222d073bc092fff\\transformed\\material-1.9.0\\res\\values-small-v4\\values-small-v4.xml",
+                    "source": "C:\\Users\\Roshni\\.gradle\\caches\\9.0-milestone-1\\transforms\\3c776767163f7068938453cda16702dc\\transformed\\material-1.9.0\\res\\values-small-v4\\values-small-v4.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",

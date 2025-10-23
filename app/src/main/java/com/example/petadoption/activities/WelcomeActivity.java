@@ -1,6 +1,8 @@
 package com.example.petadoption.activities;
 
+import com.google.firebase.auth.FirebaseAuth;
 import android.content.Intent;
+import android.widget.Toast;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
@@ -8,21 +10,19 @@ import android.view.animation.Animation;
 import android.view.animation.AnimationUtils;
 import android.widget.Button;
 import android.widget.ImageButton;
-
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.cardview.widget.CardView;
-
 import com.example.petadoption.R;
 
 public class WelcomeActivity extends AppCompatActivity {
 
     private static final String EXTRA_CATEGORY = "category";
     private static final String TAG = "WelcomeActivity";
-
     private View bottomSheetContainer;
     private Button getStartedButton;
     private ImageButton mapButton;  // Changed to ImageButton
-    private ImageButton filterButton;  // Changed to ImageButton
+    private ImageButton filterButton; // Changed to ImageButton
+    private ImageButton logoutButton;
     private Button btnViewNotesWelcome;
     private CardView dogCard;
     private CardView catCard;
@@ -64,6 +64,7 @@ public class WelcomeActivity extends AppCompatActivity {
             getStartedButton = findViewById(R.id.get_started_button);
             mapButton = findViewById(R.id.map_button);  // Now correctly as ImageButton
             filterButton = findViewById(R.id.filter_button);  // Now correctly as ImageButton
+            logoutButton = findViewById(R.id.logout_button);
             btnViewNotesWelcome = findViewById(R.id.btn_view_notes_welcome);
             dogCard = findViewById(R.id.dog_category_card);
             catCard = findViewById(R.id.cat_category_card);
@@ -73,6 +74,7 @@ public class WelcomeActivity extends AppCompatActivity {
             Log.d(TAG, "getStartedButton found: " + (getStartedButton != null));
             Log.d(TAG, "mapButton found: " + (mapButton != null));
             Log.d(TAG, "filterButton found: " + (filterButton != null));
+            Log.d(TAG, "logoutButton found: " + (logoutButton != null));
             Log.d(TAG, "btnViewNotesWelcome found: " + (btnViewNotesWelcome != null));
             Log.d(TAG, "dogCard found: " + (dogCard != null));
             Log.d(TAG, "catCard found: " + (catCard != null));
@@ -114,6 +116,16 @@ public class WelcomeActivity extends AppCompatActivity {
 
             // Filter button click listener
             filterButton.setOnClickListener(v -> openFilterDialog());
+
+            logoutButton.setOnClickListener(v -> {
+                FirebaseAuth.getInstance().signOut();  // Clears current session
+                Toast.makeText(WelcomeActivity.this, "Logged out successfully", Toast.LENGTH_SHORT).show();
+
+                Intent intent = new Intent(WelcomeActivity.this, LoginActivity.class);
+                intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+                startActivity(intent);
+                finish();
+            });
 
             // View notes button click listener
             btnViewNotesWelcome.setOnClickListener(v -> {

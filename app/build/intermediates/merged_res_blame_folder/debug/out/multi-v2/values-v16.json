@@ -1,20 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.petadoption.app-mergeDebugResources-28:/values-v16/values-v16.xml",
+            "outputFile": "com.example.petadoption.app-mergeDebugResources-37:/values-v16/values-v16.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Sai\\.gradle\\caches\\9.0-milestone-1\\transforms\\4428070d35b5908e2590b1f7977b0c86\\transformed\\core-1.9.0\\res\\values-v16\\values-v16.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endColumns": "65",
-                        "endOffsets": "116"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\Sai\\.gradle\\caches\\9.0-milestone-1\\transforms\\7ff9ee7482a8dc9b9850645cff3f693b\\transformed\\appcompat-1.6.1\\res\\values-v16\\values-v16.xml",
+                    "source": "C:\\Users\\Roshni\\.gradle\\caches\\9.0-milestone-1\\transforms\\4e2c11f9a237cb864582bfa0f95ac217\\transformed\\appcompat-1.6.1\\res\\values-v16\\values-v16.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
@@ -30,6 +20,16 @@
                         "endLines": "6",
                         "endColumns": "12",
                         "endOffsets": "289"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Roshni\\.gradle\\caches\\9.0-milestone-1\\transforms\\18853cf4a88b6b141ededb857eb1c91d\\transformed\\core-1.9.0\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
                     }
                 }
             ]
